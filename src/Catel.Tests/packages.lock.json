@@ -114,15 +114,15 @@
       },
       "Verify.NUnit": {
         "type": "Direct",
-        "requested": "[33.9.1, )",
-        "resolved": "33.9.1",
-        "contentHash": "7kSMWLRNTVJmZAU6KvEmD24+G+vojbhlx9hGxFCfzNY8uF8lWSGRg0YQnE6APHexf4MiympJBNmSrKjujDmUYg==",
+        "requested": "[33.9.3, )",
+        "resolved": "33.9.3",
+        "contentHash": "+hyFh8Z4a5zDo45S3bj2ZPxCK1RT5xfdOhO3iHAaXz1RplxSupx54oOEcUtpD5zokTKwGnGh6mNUevfb9mQRYA==",
         "dependencies": {
           "Argon": "0.38.2",
-          "DiffEngine": "21.2.3",
+          "DiffEngine": "21.2.4",
           "NUnit": "5.0.0",
           "SimpleInfoName": "3.2.1",
-          "Verify": "33.9.1"
+          "Verify": "33.9.3"
         }
       },
       "WpfAnalyzers": {
@@ -143,8 +143,8 @@
       },
       "DiffEngine": {
         "type": "Transitive",
-        "resolved": "21.2.3",
-        "contentHash": "I9Jc4hNWrT3+btXM3KNVDNqGeUtTrpvE1r2X59y2zC3jFPz1jKNGCplubpEhD3e/tBRpKQRMEFPb4BEcVrUFOQ==",
+        "resolved": "21.2.4",
+        "contentHash": "Ay8kIIdaMM3FtRKEBZ3XdvFVtO3CjYqnOKO6AyGecb6gTSGuYiYHRkawHVZSz9VLLYzuDGaFw6xYXyMgM0WOAQ==",
         "dependencies": {
           "EmptyFiles": "8.20.1"
         }
@@ -321,11 +321,11 @@
       },
       "Verify": {
         "type": "Transitive",
-        "resolved": "33.9.1",
-        "contentHash": "mOYPmOq3GYtjhiTOz7bWrb9ft9UNst9y8TzkwxyubcugWzX9JnC8RBfEE7jJMFfOTiFDiy6tYQzLRnPQejDVgw==",
+        "resolved": "33.9.3",
+        "contentHash": "oRxroEqt0kob7SVRA3eOwt3KbHVNpSDjo2EAIkfDFCaElPUJ05HNdvOwSH+8HaDKO1i9ArZUaeHEzGJPSL3xHg==",
         "dependencies": {
           "Argon": "0.38.2",
-          "DiffEngine": "21.2.3",
+          "DiffEngine": "21.2.4",
           "SimpleInfoName": "3.2.1"
         }
       },
