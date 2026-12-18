@@ -114,15 +114,15 @@
       },
       "Verify.NUnit": {
         "type": "Direct",
-        "requested": "[33.9.1, )",
-        "resolved": "33.9.1",
-        "contentHash": "7kSMWLRNTVJmZAU6KvEmD24+G+vojbhlx9hGxFCfzNY8uF8lWSGRg0YQnE6APHexf4MiympJBNmSrKjujDmUYg==",
+        "requested": "[33.9.4, )",
+        "resolved": "33.9.4",
+        "contentHash": "FYnqCoS8Pf7LOxA/TVx6muucmWfog0uO9zIzCbKlpLjLtW2A7GNmoKTb+jEommMGEyx8EzWxGJ0ylkmu4G1StA==",
         "dependencies": {
-          "Argon": "0.38.2",
-          "DiffEngine": "21.2.3",
+          "Argon": "0.41.0",
+          "DiffEngine": "21.2.4",
           "NUnit": "5.0.0",
           "SimpleInfoName": "3.2.1",
-          "Verify": "33.9.1"
+          "Verify": "33.9.4"
         }
       },
       "WpfAnalyzers": {
@@ -133,8 +133,8 @@
       },
       "Argon": {
         "type": "Transitive",
-        "resolved": "0.38.2",
-        "contentHash": "9VbAuN/j1KX0E2OVibwK1kZCIBul6Oa2K7VFE2UNVBLHD290HTpiF9T3sbEUH0u+iBipK/6VQE8lpGDC6g8cWA=="
+        "resolved": "0.41.0",
+        "contentHash": "jrWZaf4JFtxFuUQJ7h2/kLTs3pRvlw1uFPQ+Btk0SQKR5U7kYh1482qjv2eTR2QPqZyih0k0bqWZyPSLANcu/A=="
       },
       "Castle.Core": {
         "type": "Transitive",
@@ -143,8 +143,8 @@
       },
       "DiffEngine": {
         "type": "Transitive",
-        "resolved": "21.2.3",
-        "contentHash": "I9Jc4hNWrT3+btXM3KNVDNqGeUtTrpvE1r2X59y2zC3jFPz1jKNGCplubpEhD3e/tBRpKQRMEFPb4BEcVrUFOQ==",
+        "resolved": "21.2.4",
+        "contentHash": "Ay8kIIdaMM3FtRKEBZ3XdvFVtO3CjYqnOKO6AyGecb6gTSGuYiYHRkawHVZSz9VLLYzuDGaFw6xYXyMgM0WOAQ==",
         "dependencies": {
           "EmptyFiles": "8.20.1"
         }
@@ -321,11 +321,11 @@
       },
       "Verify": {
         "type": "Transitive",
-        "resolved": "33.9.1",
-        "contentHash": "mOYPmOq3GYtjhiTOz7bWrb9ft9UNst9y8TzkwxyubcugWzX9JnC8RBfEE7jJMFfOTiFDiy6tYQzLRnPQejDVgw==",
+        "resolved": "33.9.4",
+        "contentHash": "JITHFsyXk4L7H3aJBJ//Os7RRawehltwqMb+5MrKWC3xv34ILTXpb2MkQjMxiIMhtGuQrgWBTPme31ykl2xG9w==",
         "dependencies": {
-          "Argon": "0.38.2",
-          "DiffEngine": "21.2.3",
+          "Argon": "0.41.0",
+          "DiffEngine": "21.2.4",
           "SimpleInfoName": "3.2.1"
         }
       },
